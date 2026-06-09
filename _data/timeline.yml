@@ -1,6 +1,11 @@
+- title: AI/ML Researcher @ BharatGen (IIT Bombay)
+  from: 2025
+  to: present
+  description: Working on foundational model development at one of India's national LLM initiatives, with expertise in SFT, RL-based alignment, synthetic data generation, and pre-training. Built Krishi Sathi, a multi-agent system for farmers, and the BharatGen evaluation platform for benchmarking and testing.
+
 - title: Machine Learning Engineer @ Digitate (TCS Research)
   from: 2022
-  to: present
+  to: 2025
   description: Experienced in developing AI-driven solutions, including PII detection, NLP chatbots, event prediction, and automated data insights using advanced ML/DL techniques.
 
 - title: SDE Intern @ Culinda
