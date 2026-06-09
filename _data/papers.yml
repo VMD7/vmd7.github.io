@@ -1,9 +1,17 @@
+- title: "PARAM-1 BharatGen 2.9B Model"
+  authors: "Kundeshwar Pundalik, Piyush Sawarkar, Nihar Sahoo, Abhishek Shinde, Prateek Chanda, Vedant Goswami, Ajay Nagpal, Atul Singh, Viraj Thakur, Vijay Devane, et al."
+  venue: "arXiv, July 2025"
+  url: "https://huggingface.co/papers/2507.13390"
+  description: "PARAM-1 is a 2.9B parameter decoder-only language model trained from scratch with an architectural and linguistic focus on Indian diversity, addressing equitable representation, tokenization fairness, and culturally aligned evaluation across Indic languages."
+
 - title: "BhashaBench V1: A Comprehensive Benchmark for the Quadrant of Indic Domains"
-  url: https://huggingface.co/papers/2510.25409
+  authors: "Vijay Devane, Mohd Nauman, Bhargav Patel, Aniket Wakchoure, Yogeshkumar Sant, Shyam Pawar, Viraj Thakur, Ananya Godse, Sunil Patra, Neha Maurya, et al."
+  venue: "arXiv, October 2025"
+  url: "https://huggingface.co/papers/2510.25409"
+  description: "A domain-specific, multi-task, bilingual benchmark for evaluating LLMs across 74,166 curated QA pairs spanning Agriculture, Legal, Finance, and Ayurveda in English and Hindi, revealing significant performance gaps across 29+ models."
 
 - title: "AyurParam: A State-of-the-Art Bilingual Language Model for Ayurveda"
-  url: https://huggingface.co/papers/2511.02374
-
-- title: "PARAM-1 BharatGen 2.9B Model"
-  url: https://huggingface.co/papers/2507.13390
-
+  authors: "Mohd Nauman, Sravan Gvm, Vijay Devane, Shyam Pawar, Viraj Thakur, Kundeshwar Pundalik, Piyush Sawarkar, Rohit Saluja, Maunendra Desarkar, Ganesh Ramakrishnan"
+  venue: "arXiv, November 2025"
+  url: "https://huggingface.co/papers/2511.02374"
+  description: "AyurParam-2.9B is a domain-specialized bilingual LLM fine-tuned from PARAM-1 for Ayurveda, outperforming all open-source models in its size class (1.5–3B) on BhashaBench-Ayur across English and Hindi."
