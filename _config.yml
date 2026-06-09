@@ -1,8 +1,7 @@
 ### Site Settings ###
 title               : Vijay Devane
 description         : >-
-                      Machine Learning Engineer @ Digitate | 
-                      AI/ML Researcher | Creator of AutoMAS 
+                      AI/ML Researcher @ BharatGen | Creator of AutoMAS 
 baseurl             : ""            # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
 repository          : vmd7/vmd7.github.io      # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
 remote_theme        : yousinix/portfolYOU
