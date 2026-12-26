@@ -1,0 +1,6 @@
+- {repo: vLLM, title: "Native support for Param2-Embedding-1.4B", state: "In review", date: "December 2026", url: "https://github.com/vllm-project/vllm/pull/75502"}
+- {repo: MTEB, title: "Add Param2-Embedding-1.4B, for English and 22 Indian languages", state: Merged, date: "December 2026", url: "https://github.com/embeddings-benchmark/mteb/pull/6491"}
+- {repo: vLLM recipes, title: "Serve Param2-17B, a mixture-of-experts model with 2.4B active parameters, on one GPU", state: Merged, date: "September 2026", url: "https://github.com/vllm-project/recipes/pull/1001"}
+- {repo: Presidio, title: "Span Marker recognizer sample", state: Merged, date: "March 2024", url: "https://github.com/data-privacy-stack/presidio/pull/1321"}
+- {repo: Presidio, title: "Leniency setting for the phone number recognizer", state: Merged, date: "February 2024", url: "https://github.com/data-privacy-stack/presidio/pull/1311"}
+- {repo: Presidio, title: "Better handling of overlapping entities in the anonymizer", state: Merged, date: "January 2024", url: "https://github.com/data-privacy-stack/presidio/pull/1196"}

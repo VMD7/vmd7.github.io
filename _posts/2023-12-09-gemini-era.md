@@ -1,5 +1,5 @@
 ---
-title: Entering the Gemini Era- LLM’s Multimodal Leap Towards AGI
+title: "Entering the Gemini Era: LLM’s Multimodal Leap Towards AGI"
 tags: [LLM, Gemini]
 style: fill
 color: light

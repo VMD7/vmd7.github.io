@@ -1,23 +1,5 @@
 ---
-layout: default
-title: Publications
+layout: redirect
 permalink: /publications/
-weight: 4
+to: "/#publications"
 ---
-
-<div class="row">
-{% for paper in site.data.papers %}
-  <div class="col-12 mb-3">
-    <div class="card h-100">
-      <div class="card-body">
-        <h5 class="card-title mb-1">
-          <a href="{{ paper.url }}" target="_blank">{{ paper.title }}</a>
-        </h5>
-        <p class="card-text text-muted mb-1"><small>{{ paper.authors }}</small></p>
-        <p class="card-text text-muted mb-2"><em><small>{{ paper.venue }}</small></em></p>
-        <p class="card-text">{{ paper.description }}</p>
-      </div>
-    </div>
-  </div>
-{% endfor %}
-</div>

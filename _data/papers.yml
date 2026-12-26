@@ -1,17 +1,41 @@
-- title: "PARAM-1 BharatGen 2.9B Model"
-  authors: "Kundeshwar Pundalik, Piyush Sawarkar, Nihar Sahoo, Abhishek Shinde, Prateek Chanda, Vedant Goswami, Ajay Nagpal, Atul Singh, Viraj Thakur, Vijay Devane, et al."
-  venue: "arXiv, July 2025"
-  url: "https://huggingface.co/papers/2507.13390"
-  description: "PARAM-1 is a 2.9B parameter decoder-only language model trained from scratch with an architectural and linguistic focus on Indian diversity, addressing equitable representation, tokenization fairness, and culturally aligned evaluation across Indic languages."
-
+# Shown on the home page in this order. "lead: true" highlights the paper.
 - title: "BhashaBench V1: A Comprehensive Benchmark for the Quadrant of Indic Domains"
-  authors: "Vijay Devane, Mohd Nauman, Bhargav Patel, Aniket Wakchoure, Yogeshkumar Sant, Shyam Pawar, Viraj Thakur, Ananya Godse, Sunil Patra, Neha Maurya, et al."
-  venue: "arXiv, October 2025"
-  url: "https://huggingface.co/papers/2510.25409"
-  description: "A domain-specific, multi-task, bilingual benchmark for evaluating LLMs across 74,166 curated QA pairs spanning Agriculture, Legal, Finance, and Ayurveda in English and Hindi, revealing significant performance gaps across 29+ models."
+  authors: "Vijay Devane, Mohd Nauman, Bhargav Patel, Aniket Mahendra Wakchoure, Yogeshkumar Sant, Shyam Pawar, Viraj Thakur, Ananya Godse, Sunil Patra, Neha Maurya, et al."
+  venue: "Findings of EMNLP 2026"
+  year: 2026
+  lead: true
+  url: "https://arxiv.org/abs/2510.25409"
+  description: "A bilingual benchmark of 74,166 curated exam questions in agriculture, law, finance and Ayurveda, covering 90+ subdomains and used to evaluate 29+ models."
 
 - title: "AyurParam: A State-of-the-Art Bilingual Language Model for Ayurveda"
-  authors: "Mohd Nauman, Sravan Gvm, Vijay Devane, Shyam Pawar, Viraj Thakur, Kundeshwar Pundalik, Piyush Sawarkar, Rohit Saluja, Maunendra Desarkar, Ganesh Ramakrishnan"
-  venue: "arXiv, November 2025"
-  url: "https://huggingface.co/papers/2511.02374"
-  description: "AyurParam-2.9B is a domain-specialized bilingual LLM fine-tuned from PARAM-1 for Ayurveda, outperforming all open-source models in its size class (1.5–3B) on BhashaBench-Ayur across English and Hindi."
+  authors: "Sravan Gorugantu, Mohd Nauman, Vijay Devane, Shyam Pawar, Viraj Thakur, Kundeshwar Pundalik, Piyush Sawarkar, Rohit Saluja, Maunendra Desarkar, Ganesh Ramakrishnan"
+  venue: "arXiv"
+  year: 2025
+  url: "https://arxiv.org/abs/2511.02374"
+  description: "A 2.9B model specialised for Ayurveda in English and Hindi. It beats every open instruction-tuned model in its size class (1.5 to 3B) on BhashaBench-Ayur."
+
+- title: "PARAM-1 BharatGen 2.9B Model"
+  authors: "Kundeshwar Pundalik, Piyush Sawarkar, Nihar Sahoo, Abhishek Shinde, Prateek Chanda, Vedant Goswami, Ajay Nagpal, Atul Singh, Viraj Thakur, Vijay Devane, et al."
+  venue: "arXiv"
+  year: 2025
+  url: "https://arxiv.org/abs/2507.13390"
+  description: "A 2.9B decoder-only model trained from scratch on Hindi and English, with a tokenizer adapted to Indian morphology and 25% of the corpus reserved for Indic languages."
+
+- title: "MILA (Multilingual Indic Language Archive): A Dataset for Equitable Multilingual LLMs"
+  authors: "Piyush Sawarkar, Ajay Nagpal, Viraj Thakur, Mohd Nauman, Shyam Pawar, Nihar Sahoo, et al., with Vijay Devane"
+  venue: "Manuscript"
+  year: 2025
+  description: "A curated pre-training corpus for Indian languages, released with IndicMMLU, a verified translation of MMLU into 16 of them."
+
+- title: "Deepfake Generation and Detection Using Deep Neural Networks"
+  authors: "Vijay Devane"
+  venue: "Undergraduate work"
+  year: 2022
+  description: "Generating and detecting manipulated video with deep networks."
+
+- title: "Study of Newton-Cotes Integration Formulas using C++ Programming Language and Excel Software"
+  authors: "Vijay Devane, et al."
+  venue: "Undergraduate work"
+  year: 2020
+  url: "https://www.semanticscholar.org/paper/24c67161d120cebb25ce76ca6fa3075c41358e8a"
+  description: "Numerical integration, implemented and compared in C++ and Excel."

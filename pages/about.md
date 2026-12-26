@@ -1,31 +1,5 @@
 ---
-layout: page
-title: About
+layout: redirect
 permalink: /about/
-weight: 3
+to: "/#about"
 ---
-
-# **About Me**
-
-Hi I am **{{ site.author.name }}** :wave:,<br>
-AI/ML Engineer and Researcher with 4 years of experience building intelligent systems across the full stack, from production NLP pipelines and generative AI architectures to training large language models from scratch. Currently contributing to **BharatGen** at IIT Bombay, one of India's foundational model initiatives, with expertise in SFT, RL-based alignment, synthetic data generation, and model evaluation.
-
-Want to connect with me?
-
-- <i class="fab fa-linkedin"></i> [linkedin](https://www.linkedin.com/in/vijay-devane)
-- <i class="fab fa-github"></i> [github](https://www.github.com/vmd7)
-- <i class="fab fa-medium"></i> [medium](https://medium.com/@devanevijay007)
-
-Or, just keep scrolling :wink:
-
-<!-- <div class="row">
-{% include about/skills.html title="Programming Skills" source=site.data.programming-skills %}
-{% include about/skills.html title="Other Skills" source=site.data.other-skills %}
-</div> -->
-
-<div class="row">
-{% include about/timeline.html %}
-</div>
-
----
-

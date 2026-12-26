@@ -1,5 +1,5 @@
 ---
-title: Vector Databases- Your AI’s Secret Supercharge
+title: "Vector Databases: Your AI’s Secret Supercharge"
 tags: [LLM, Vector Databases, Embeddings]
 style: border
 color: primary
